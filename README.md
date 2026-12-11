@@ -1,3 +1,4 @@
+
 # 🧠 MindClay — Mental Health Score Prediction
 
 A React + Vite + Tailwind claymorphism frontend for the supplied FastAPI regression model.
@@ -108,3 +109,6 @@ The backend adds `group_country` using the same top-country grouping used during
   artifact in `backend/`.
 - Do not retrain or replace the model as part of a frontend change.
 - A model prediction is an estimate, not a medical diagnosis.
+
+# mental-health-prediction-website
+
