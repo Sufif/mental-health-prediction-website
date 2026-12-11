@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+.env.local
+.venv/
+__pycache__/
+*.py[cod]
+backend/Mental_Health_Model.pkl
